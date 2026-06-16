@@ -1,0 +1,35 @@
+body{margin: 0px;}
+main{margin: 20px;
+margin-right: 20px;}
+h2,h1{text-align: left;}
+.navbar ul {list-style-type: none;
+background-color: antiquewhite;
+padding: 0px;
+margin: 0px;
+overflow: hidden;}
+.navbar a{color: grey;
+text-decoration: none;
+padding: 15px;
+display: block;
+text-align: center;
+}
+.navbar a:hover{
+    background-color: black;
+}.navbar li{float: left;}
+h2{color: rgb(21, 231, 21);}
+h1{color: rgb(216, 216, 33);}
+img {width:  100%;
+max-width: 400px;
+object-fit: cover;
+vertical-align: middle;
+}
+.wrapper{
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5rem;
+}
+.intro{flex: 1;}
+button{color: rgb(168, 168, 42);}
